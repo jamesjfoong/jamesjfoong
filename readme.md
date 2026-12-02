@@ -12,7 +12,6 @@
    | Project | Description | Tech |
    |---------|-------------|------|
    | [pi-ollama](https://github.com/jamesjfoong/pi-ollama) | Auto-discover Ollama models for pi — zero config | TypeScript, Node.js |
-   | [github-pr-review-mcp](https://github.com/jamesjfoong/github-pr-review-mcp) | MCP server for AI-powered PR reviews | TypeScript |
    | [portfolio](https://jamesjfoong.vercel.app) | Personal site | Next.js, TypeScript |
 
    ---
